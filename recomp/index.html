@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Recomp, turn-by-turn directions for the gym</title>
-<meta name="description" content="Recomp is a gym coach for iPhone and Apple Watch: one instruction at a time, with a voice and taps on your wrist to say what comes next.">
+<title>Recomp: food, workouts and weight in one app</title>
+<meta name="description" content="Recomp is an app for iPhone and Apple Watch that keeps food, workouts and weight together: quick food logging, a coach in your ear, and your weight as a trend. Private beta, by invitation.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -17,55 +17,82 @@
 <nav aria-label="Pages"><a href="../recomp/" aria-current="page">Recomp</a><a href="../recomp/privacy/">Privacy</a><a href="../recomp/support/">Support</a></nav>
 </div></header>
 <main id="main">
-<section class="opening"><div class="wrap duo">
+<section class="opening"><div class="wrap front">
 <div class="words">
-<p class="quiet">Recomp for iPhone and Apple Watch</p>
-<h1>Turn-by-turn directions for the gym</h1>
-<p class="lead">A maps app gives you the next turn, not the whole map. Recomp does that for your workout: one thing to do, and what comes next before you get there.</p>
-<p>Private beta through Apple’s TestFlight, by invitation.</p>
+<h1>What you eat, how you train, what you weigh. One app.</h1>
+<p class="lead">Recomp makes food quick to log, puts a coach in your ear while you train, and shows your weight as a trend.</p>
 </div>
-<figure class="devices"><svg class="phone" viewBox="0 0 416 846" role="img" aria-label="The Today screen on iPhone. The big line says: Gym at 5:30 PM, 80 minutes, done about 6:50. Below it a road winds through mountains, with today’s stretch lit in three colors for warm-up, lifting and cardio." font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<defs><clipPath id="ps"><rect x="13" y="13" width="390" height="820" rx="56"/></clipPath></defs>
-<rect x="1" y="1" width="414" height="844" rx="68" fill="#0b0d11" stroke="#59616d" stroke-width="2"/>
-<g clip-path="url(#ps)"><rect x="13" y="13" width="390" height="820" fill="#000"/><image href="../img/road.jpg" x="13" y="13" width="390" height="567"/></g>
-<g transform="translate(8 8)">
-<rect x="146" y="18" width="108" height="31" rx="15.500" fill="#000"/>
-<text x="62" y="41" font-size="15.5" font-weight="700" fill="#fff" text-anchor="middle">4:52</text><path d="M318 41v-4M323 41v-6M328 41v-8M333 41v-11" stroke="#fff" stroke-width="3" stroke-linecap="round"/><rect x="343" y="30" width="22" height="11.500" rx="3.500" fill="none" stroke="#fff" stroke-opacity=".6"/><rect x="345" y="32" width="16" height="7.500" rx="2" fill="#fff"/>
-<text x="24" y="84" font-size="14.5" font-weight="700" fill="#fff" text-anchor="start">Today <tspan font-weight="500" fill="#E3E8EF">· Tue, January 12</tspan></text>
-<rect x="24" y="98" width="44" height="44" rx="11.9" fill="#FF7A3D"/><path d="M39.8 129.7V120.0a4.4 4.4 0 0 1 4.4 -4.4H54.8M49.1 109.4L55.2 115.6L49.1 121.8" fill="none" stroke="#14100c" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/><text x="82" y="122" font-size="25" font-weight="800" fill="#fff" text-anchor="start" font-stretch="expanded">Gym at 5:30 PM</text><text x="82" y="142" font-size="13.5" font-weight="600" fill="#E3E8EF" text-anchor="start">80 min, done about 6:50</text>
-<path d="M162 307V273" stroke="#FF7A3D" stroke-width="1.500"/><circle cx="162" cy="307" r="4" fill="#FF7A3D" stroke="#fff" stroke-width="1.500"/><rect x="130" y="249" width="64" height="24" rx="8" fill="#0b1119" fill-opacity=".86"/><text x="162" y="265.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">Thu <tspan font-weight="500">Gym</tspan></text><path d="M272 349V329" stroke="#B78CFF" stroke-width="1.500"/><circle cx="272" cy="349" r="4" fill="#B78CFF" stroke="#fff" stroke-width="1.500"/><rect x="236" y="305" width="71" height="24" rx="8" fill="#0b1119" fill-opacity=".86"/><text x="272" y="321.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">Sat <tspan font-weight="500">Game</tspan></text>
-<rect x="20" y="560" width="20" height="6" rx="3" fill="#2FD3C0"/><rect x="43" y="560" width="238" height="6" rx="3" fill="#FF7A3D"/><rect x="284" y="560" width="96" height="6" rx="3" fill="#FF4F8B"/>
-<text x="20" y="586" font-size="13" font-weight="700" fill="#fff" text-anchor="start">Warm-up</text><text x="20" y="603" font-size="12" font-weight="500" fill="#9AA3B2" text-anchor="start">5 min</text><text x="108" y="586" font-size="13" font-weight="700" fill="#fff" text-anchor="start">Lifting</text><text x="108" y="603" font-size="12" font-weight="500" fill="#9AA3B2" text-anchor="start">55 min, leg press first</text><text x="284" y="586" font-size="13" font-weight="700" fill="#fff" text-anchor="start">Cardio</text><text x="284" y="603" font-size="12" font-weight="500" fill="#9AA3B2" text-anchor="start">20 min</text>
-<text x="20" y="642" font-size="22" font-weight="800" fill="#fff" text-anchor="start" font-stretch="expanded">84 g</text><text x="78" y="642" font-size="13" font-weight="600" fill="#E3E8EF" text-anchor="start">of 130 g protein</text><text x="380" y="642" font-size="12.5" font-weight="500" fill="#9AA3B2" text-anchor="end">46 g to go</text>
-<rect x="20" y="652" width="360" height="7" rx="3.500" fill="#1E2A3E"/><rect x="20" y="652" width="232" height="7" rx="3.500" fill="#2FD3C0"/>
-<text x="20" y="686" font-size="12" font-weight="500" fill="#9AA3B2" text-anchor="start">Calories</text><text x="20" y="707" font-size="18" font-weight="800" fill="#fff" text-anchor="start">920 <tspan font-size="12">left</tspan></text><text x="148" y="686" font-size="12" font-weight="500" fill="#9AA3B2" text-anchor="start">Weight</text><text x="148" y="707" font-size="18" font-weight="800" fill="#fff" text-anchor="start">171.4 <tspan font-size="12">lb</tspan></text><text x="276" y="686" font-size="12" font-weight="500" fill="#9AA3B2" text-anchor="start">Water</text><text x="276" y="707" font-size="18" font-weight="800" fill="#fff" text-anchor="start">48 <tspan font-size="12">oz</tspan></text>
-<rect x="16" y="740" width="368" height="62" rx="31" fill="#1d222b"/><path transform="translate(62 766)" d="M0 -9v3M0 6v3M-9 0h3M6 0h3M-6.4 -6.4l2 2M4.400 4.400l2 2M-6.400 6.400l2 -2M4.400 -4.400l2 -2M4 0a4 4 0 1 1 -8 0a4 4 0 1 1 8 0" fill="none" stroke="#2FD3C0" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/><text x="62" y="791" font-size="10.5" font-weight="600" fill="#2FD3C0" text-anchor="middle">Today</text><path transform="translate(154 766)" d="M-8 -6.500h16v14h-16zM-8 -2h16M-4 -9v4M4 -9v4" fill="none" stroke="#C9D1DD" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/><text x="154" y="791" font-size="10.5" font-weight="600" fill="#C9D1DD" text-anchor="middle">Plan</text><path transform="translate(246 766)" d="M-6 -9v6a2.500 2.500 0 0 0 5 0v-6M-3.500 -9v18M5 9v-18c-3 2 -3.500 6 -3 10h3" fill="none" stroke="#C9D1DD" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/><text x="246" y="791" font-size="10.5" font-weight="600" fill="#C9D1DD" text-anchor="middle">Food</text><path transform="translate(338 766)" d="M-9 -8v16h18M-5 3l4 -5 3 3 5 -7" fill="none" stroke="#C9D1DD" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/><text x="338" y="791" font-size="10.5" font-weight="600" fill="#C9D1DD" text-anchor="middle">Progress</text>
-</g>
-</svg>
-<img class="watch" src="../img/watch-rest.svg" width="248" height="296" alt="Recomp on Apple Watch during a rest: 43 seconds left, then set 3, 140 pounds for 10 reps."></figure>
+<ul class="three">
+<li class="t-food"><b>Food</b><img src="../img/ways-tall.jpg" width="518" height="843" alt="Ways to add food: Scan, the barcode on a package; Restaurant; Drinks; Photo, a plate, screenshot or receipt; Describe it, say or type what you had."></li>
+<li class="t-gym"><b>Workouts</b><span class="watch"><img src="../img/watch-set.png" width="416" height="496" alt="A set on Apple Watch: leg press, set 2 of 3, aim for 10 reps at 140 pounds, and one button, Set done."></span></li>
+<li class="t-weight"><b>Weight</b><img src="../img/climb-small.jpg" width="636" height="424" alt="The climb on the Progress screen: a glowing trail uphill past two tents, from Start: 210 lb toward Next camp: 195 lb."></li>
+</ul>
+<p class="go quiet">For iPhone and Apple Watch. Private beta through Apple’s TestFlight, by invitation.</p>
 </div></section>
 <section class="block"><div class="wrap">
-<h2>One session, start to finish</h2>
-<p class="lead">Each part has its own color, so a glance tells you where you are. A voice in your headphones and taps on your wrist do most of the talking.</p>
+<h2>The short version</h2>
+<ul class="glance six">
+<li><div class="shot"><img src="../img/ways.jpg" width="500" height="333" alt="Ways to add food: Scan, the barcode on a package, and Restaurant menus."></div><div><h3>Food, the quick way</h3><p>Scan it, photograph it, say it, or pick it from a restaurant menu.</p></div></li>
+<li><div class="shot"><img src="../img/today-food.jpg" width="475" height="253" alt="Part of the Today screen: 74.5 of 145 grams of protein, 1,055 calories left of a target of 2,150, and a 7-day average weight of 197.0 pounds."></div><div><h3>A target from your own numbers</h3><p>Daily calories worked out from what you log and what you weigh.</p></div></li>
+<li><div class="shot heard"><svg viewBox="0 0 48 24" aria-hidden="true" focusable="false"><path d="M4 9v6M12 5v14M20 1v22M28 6v12M36 3v18M44 9v6"/></svg><p><b>You hear</b> “Heaviest leg press yet.”</p></div><div><h3>A coach in your ear</h3><p>It talks you through your workout, suggests one small thing for today, and answers your questions.</p></div></li>
+<li><div class="shot"><span class="watch"><img src="../img/watch-set.png" width="416" height="496" alt="A set on Apple Watch: leg press, set 2 of 3, aim for 10 reps at 140 pounds, and one button, Set done."></span></div><div><h3>Workouts on your wrist</h3><p>One set at a time, with the next weight worked out for you.</p></div></li>
+<li><div class="shot"><img src="../img/week.jpg" width="647" height="431" alt="A road through green hills, with the days ahead marked on it: hockey on Friday, gym on Monday and next Wednesday."></div><div><h3>A week that fits</h3><p>Gym days planned around your sport and the time you have.</p></div></li>
+<li><div class="shot"><img src="../img/climb-small.jpg" width="636" height="424" alt="The climb on the Progress screen: a glowing trail uphill past two tents, from Start: 210 lb toward Next camp: 195 lb."></div><div><h3>Weight as a trend</h3><p>A 7-day average, so one odd morning doesn’t set you back.</p></div></li>
+</ul>
+<p class="note">The screens on this page are from the app. Their numbers are a made-up example. The coach’s suggestions and answers need an iPhone with Apple Intelligence turned on.</p>
+</div></section>
+<section class="block"><div class="wrap duo">
+<div class="words">
+<h2>Food without the homework</h2>
+<p class="lead">Log it the quickest way you can, then get on with your day.</p>
+<ul class="facts">
+<li>Tap a food you often have, and it’s logged.</li>
+<li>Scan a barcode or a nutrition label.</li>
+<li>Say it or type it: “chicken breast and rice.”</li>
+<li>Take a photo of your plate and check the amounts.</li>
+<li>Pick a restaurant meal from its menu.</li>
+</ul>
+<p>Recomp keeps count of your protein and calories. Once you’ve logged and weighed in for a while, it works out your daily calories from your own numbers, and says how.</p>
+</div>
+<figure class="picture"><img src="../img/describe.jpg" width="810" height="905" alt="“Turkey, mashed potatoes and a roll” typed in, and below it the three foods Recomp found, each with its calories and protein, and a Log it button."></figure>
+</div></section>
+<section class="block"><div class="wrap duo flip">
+<div class="words">
+<h2>A coach for the gym, and for the rest of the day</h2>
+<p class="lead">It’s in your headphones while you train, and on your Today screen when you don’t.</p>
+<ul class="facts">
+<li>It tells you what’s next, when your rest is over and when to push.</li>
+<li>When you beat your best, it says so: “Heaviest leg press yet.”</li>
+<li>You choose how it talks: gentle, steady, tough love or drill sergeant.</li>
+<li>Each day it suggests one small thing that fits, such as what to eat next.</li>
+<li>Ask it a question, such as “How am I doing on protein this week?” It looks at your own log to answer.</li>
+</ul>
+<p>The voice is part of the app, so it needs no internet. The suggestions and answers are written on your iPhone, by Apple Intelligence. The coach is an AI, voice included, not a person, and it can get things wrong.</p>
+</div>
+<figure class="picture"><img src="../img/today-coach.jpg" width="850" height="336" alt="Part of the Today screen: protein, calories, weight and water, and under them the coach’s suggestion: Have Greek yogurt with a handful of nuts."></figure>
+</div></section>
+<section class="block"><div class="wrap">
+<h2>Turn-by-turn directions for the gym</h2>
+<p class="lead">A maps app gives you the next turn, not the whole map. Recomp does that for your workout. Each part has its own color, so a glance tells you where you are. A voice in your headphones and taps on your wrist do most of the talking.</p>
 <ol class="session">
 <li class="here" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="#fff"/><path d="M22 34L11 14l11 5 11-5z" fill="#0A6B61"/></svg></li>
-<li class="stop warmup"><div><h3>Warm-up</h3><p>Your coach says hello and sums up where you are, from your own numbers. The first exercise is already on the screen.</p><p class="cue">You hear: <b>a short briefing for today.</b></p></div>
-<img class="watch" src="../img/watch-warmup.svg" width="248" height="296" alt="Warm-up on the watch: elliptical, 3 minutes 6 seconds left, then leg press at 140 pounds."></li>
-<li class="stop lift"><div><h3>Lift</h3><p>One exercise, one weight, one number to aim for. Do the set and tap Set done. The next weight comes from how your sets went.</p><p class="cue">You hear: <b>“Next up: Leg press. Head over and set up.”</b></p></div>
-<img class="watch" src="../img/watch-set.svg" width="248" height="296" alt="A set on the watch: leg press, set 2 of 3, aim for 10 reps at 140 pounds, with a Set done button."></li>
-<li class="stop rest"><div><h3>Rest</h3><p>The clock runs by itself, with the next set under it. If the machine is taken, Busy, do later moves it down the road.</p><p class="cue">You feel: <b>a tap at 30 seconds, at 10 seconds, and when it’s time.</b></p></div>
-<img class="watch" src="../img/watch-rest.svg" width="248" height="296" alt="A rest on the watch: 43 seconds left, then set 3 at 140 pounds for 10 reps."></li>
+<li class="stop warmup"><div><h3>Warm-up</h3><p>An easy start, with a heart rate to stay under. The first exercise is already on the screen.</p><p class="cue">You hear: <b>“Warm-up. 5 minutes, easy pace.”</b></p></div>
+<span class="watch"><img src="../img/watch-warmup.png" width="416" height="496" alt="The warm-up on Apple Watch: elliptical, 3:01 on the clock, heart rate 104, aim under 120, then leg press, 140 pounds for 10 reps."></span></li>
+<li class="stop lift"><div><h3>Lift</h3><p>One exercise, one weight, one number to aim for. Do the set and tap Set done. The next weight comes from how your sets went.</p><p class="cue">You hear: <b>“Next up: Leg press. Head over and set up; 2 minutes.”</b></p></div>
+<span class="watch"><img src="../img/watch-set.png" width="416" height="496" alt="A set on Apple Watch: leg press, set 2 of 3, aim for 10 reps at 140 pounds, and one button, Set done."></span></li>
+<li class="stop rest"><div><h3>Rest</h3><p>The clock runs by itself, with the next set under it. And when a machine is taken, you can tell Recomp you’ll do that exercise later.</p><p class="cue">You feel: <b>a tap at 30 seconds, at 10 seconds, and when it’s time.</b></p></div>
+<span class="watch"><img src="../img/watch-rest.png" width="416" height="496" alt="A rest on Apple Watch: 43 seconds on the clock, then set 3, 140 pounds for 10 reps or more."></span></li>
 <li class="stop cardio"><div><h3>Cardio</h3><p>Elliptical or treadmill, with short pushes and the heart rate to hold. You don’t have to watch the clock.</p><p class="cue">You hear: <b>“Push in 10 seconds. Resistance up.”</b></p></div>
-<img class="watch" src="../img/watch-cardio.svg" width="248" height="296" alt="Cardio on the watch: push 2 of 3, 1 minute 12 seconds left, heart rate 141, in your zone."></li>
-<li class="stop finish"><div><h3>You’ve arrived</h3><p>A short summary, and the workout saved to Apple Health. That’s it for today.</p><p class="cue">You see: <b>what you did, and what goes up next time.</b></p></div>
-<img class="watch" src="../img/watch-arrived.svg" width="248" height="296" alt="The end on the watch: You’ve arrived, 78 minutes, 18 sets, 20 minutes of cardio, and next time 145 pounds."></li>
+<span class="watch"><img src="../img/watch-cardio.png" width="416" height="496" alt="Cardio on Apple Watch: elliptical, push 2 of 3, 1:13 on the clock, heart rate 141 in zone 3, which is 136 to 148, and 9:32 of 20:00 done."></span></li>
+<li class="stop finish"><div><h3>You’ve arrived</h3><p>A short summary, and the workout saved to Apple Health. That’s it for today.</p><p class="cue">You see: <b>your sets, your cardio, your top set and your time.</b></p></div>
+<span class="watch"><img src="../img/watch-arrived.png" width="416" height="496" alt="The end on Apple Watch: You’ve arrived, 78 minutes, 16 of 16 sets, 20 minutes of cardio, average heart rate 118, top set 140 pounds for 12 reps."></span></li>
 </ol>
 </div></section>
 <section class="block"><div class="wrap">
 <h2>Your sport comes first</h2>
 <p class="lead">Tell Recomp what you play. It plans gym days around your games and keeps the day before and the day after a hard one free.</p>
 <ol class="week" aria-label="An example week">
-<li class="day gym"><b>Mon</b><i>Gym</i><span>55 minutes of lifting</span></li><li class="day "><b>Tue</b><i>Rest</i><span></span></li><li class="day gym"><b>Wed</b><i>Gym</i><span>Lifting and cardio</span></li><li class="day "><b>Thu</b><i>Rest</i><span></span></li><li class="day "><b>Fri</b><i>Rest</i><span>Fresh for the game</span></li><li class="day game"><b>Sat</b><i>Game</i><span>From your calendar</span></li><li class="day "><b>Sun</b><i>Rest</i><span>After the game</span></li>
+<li class="day gym"><b>Mon</b><i>Gym</i><span>55 minutes of lifting</span></li><li class="day "><b>Tue</b><i>Rest</i><span></span></li><li class="day gym"><b>Wed</b><i>Gym</i><span>Lifting and cardio</span></li><li class="day "><b>Thu</b><i>Rest</i><span>Fresh for the game</span></li><li class="day game"><b>Fri</b><i>Game</i><span>From your calendar</span></li><li class="day "><b>Sat</b><i>Rest</i><span>After the game</span></li><li class="day "><b>Sun</b><i>Rest</i><span></span></li>
 </ol>
 <p class="note">An example week. Game days can come from a calendar you choose, if you allow it.</p>
 <div class="trio">
@@ -77,7 +104,7 @@
 <section class="block"><div class="wrap duo flip">
 <div class="words">
 <h2>Progress is a climb</h2>
-<p class="lead">Your trail so far is lit behind you, with camps along the way and your goal at the top.</p>
+<p class="lead">Your trail so far is lit behind you, from where you started, and the next camp is marked ahead.</p>
 <ul class="facts">
 <li>Weight shows as a 7-day average, so one odd morning doesn’t set you back.</li>
 <li>Your best lifts are marked in gold.</li>
@@ -85,20 +112,7 @@
 <li>Estimates say they’re estimates, and where they come from.</li>
 </ul>
 </div>
-<figure class="picture"><img src="../img/climb.jpg" width="880" height="880" alt="A trail climbing through a mountain valley at sunset. The part already walked glows, tents mark the camps along it, and a flag stands on the summit."></figure>
-</div></section>
-<section class="block"><div class="wrap duo">
-<div class="words">
-<h2>Food without the homework</h2>
-<p class="lead">Log it the quickest way you can, then get on with your day.</p>
-</div>
-<ul class="facts">
-<li>Tap a food you often have, and it’s logged.</li>
-<li>Scan a barcode or a nutrition label.</li>
-<li>Say it or type it: “turkey, mashed potatoes and a roll.”</li>
-<li>Take a photo of your plate and check the amounts.</li>
-<li>Pick a restaurant meal from its menu.</li>
-</ul>
+<figure class="picture"><img src="../img/climb.jpg" width="740" height="426" alt="The climb on the Progress screen. A glowing trail runs uphill past two lit tents from a sign that says Start: 210 lb, and a dotted path leads on to a tent marked Next camp: 195 lb."></figure>
 </div></section>
 <section class="block"><div class="wrap duo">
 <div class="words">
@@ -110,12 +124,14 @@
 <dl>
 <div><dt>iPhone</dt><dd>iOS 27.2 or later</dd></div>
 <div><dt>Apple Watch</dt><dd>watchOS 27.2 or later</dd></div>
+<div><dt>To hear the coach</dt><dd>Headphones, connected to your iPhone</dd></div>
+<div><dt>For its suggestions and answers</dt><dd>An iPhone with Apple Intelligence, turned on</dd></div>
 <div><dt>Status</dt><dd>Private beta through Apple’s TestFlight, by invitation</dd></div>
 <div><dt>Age</dt><dd>18 or older</dd></div>
 <div><dt>Help</dt><dd><a href="support/">Support</a></dd></div>
 </dl></div>
 </div>
-<div class="wrap"><p class="note">The screens on this page are drawings, with made-up numbers. Recomp’s numbers and coaching are general fitness information, not medical advice.</p></div>
+<div class="wrap"><p class="note">Recomp’s numbers and coaching are general fitness information, not medical advice.</p></div>
 </section>
 </main>
 <footer class="foot"><div class="wrap">
